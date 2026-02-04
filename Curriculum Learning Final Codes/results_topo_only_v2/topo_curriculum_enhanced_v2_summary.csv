@@ -1,0 +1,10 @@
+dataset,gnn_type,normalization,topological_method,best_acc_no_curriculum,best_acc_curriculum,best_ripser_thresh,improvement_pct
+IMDB-MULTI,GIN,robust,diffusion_distance_enhanced_v2,0.47333333333333333,0.48,0.45,0.6666666666666654
+IMDB-MULTI,GCN,robust,diffusion_distance_enhanced_v2,0.48333333333333334,0.4866666666666667,0.3,0.3333333333333355
+IMDB-MULTI,SAGE,robust,diffusion_distance_enhanced_v2,0.48,0.48333333333333334,0.4,0.3333333333333355
+NCI1,GIN,robust,diffusion_distance_enhanced_v2,0.7055961070559611,0.7177615571776156,0.5,1.2165450121654486
+NCI1,GCN,robust,diffusion_distance_enhanced_v2,0.7104622871046229,0.7055961070559611,0.35,-0.48661800486617945
+NCI1,SAGE,robust,diffusion_distance_enhanced_v2,0.718978102189781,0.7153284671532847,0.35,-0.36496350364962904
+NCI109,GIN,robust,diffusion_distance_enhanced_v2,0.6670702179176755,0.6791767554479419,0.4,1.210653753026636
+NCI109,GCN,robust,diffusion_distance_enhanced_v2,0.6828087167070218,0.6828087167070218,0.3,0.0
+NCI109,SAGE,robust,diffusion_distance_enhanced_v2,0.6937046004842615,0.6900726392251816,0.4,-0.3631961259079941

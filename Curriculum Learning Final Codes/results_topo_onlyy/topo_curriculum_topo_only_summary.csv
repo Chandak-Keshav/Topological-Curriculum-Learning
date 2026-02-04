@@ -1,0 +1,4 @@
+dataset,gnn_type,topological_method,best_acc_no_curriculum,best_acc_curriculum,best_ripser_thresh,improvement_pct
+IMDB-BINARY,GIN,diffusion_distance_topo_only,0.745,0.735,0.45,-1.0000000000000009
+IMDB-BINARY,GCN,diffusion_distance_topo_only,0.715,0.74,0.35,2.500000000000002
+IMDB-BINARY,SAGE,diffusion_distance_topo_only,0.72,0.73,0.4,1.0000000000000009

@@ -1,0 +1,12 @@
+Topological Feature Descriptions:
+- total_pers_H1: Total persistence of H1 features (holes/cycles)
+- mean_pers_H1: Mean persistence of H1 features
+- std_pers_H1: Standard deviation of H1 persistence
+- max_pers_H1: Maximum persistence of H1 features
+- n_holes: Number of holes detected
+- total_pers_H0: Total persistence of H0 features (components)
+- mean_pers_H0: Mean persistence of H0 features
+- max_pers_H0: Maximum persistence of H0 features
+- norm_entropy_H0: Normalized entropy of H0 lifetimes
+- norm_entropy_H1: Normalized entropy of H1 lifetimes
+- norm_entropy_combined: Combined normalized entropy

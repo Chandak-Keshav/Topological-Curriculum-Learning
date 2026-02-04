@@ -1,0 +1,2 @@
+dataset,gnn_type,best_threshold,best_threshold_acc,best_diffusion_time,best_diffusion_acc
+PROTEINS,GIN,0.44,0.7174887892376681,1,0.7174887892376681

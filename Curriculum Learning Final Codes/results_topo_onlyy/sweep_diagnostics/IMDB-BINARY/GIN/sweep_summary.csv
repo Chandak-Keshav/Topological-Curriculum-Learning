@@ -1,0 +1,2 @@
+dataset,gnn_type,best_threshold,best_threshold_acc,best_diffusion_time,best_diffusion_acc
+IMDB-BINARY,GIN,0.1,0.725,43,0.73

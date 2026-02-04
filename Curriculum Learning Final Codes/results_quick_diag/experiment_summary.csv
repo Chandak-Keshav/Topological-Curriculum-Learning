@@ -1,0 +1,2 @@
+dataset,gnn_type,best_acc_no_curriculum,best_acc_curriculum,improvement_pct
+PROTEINS,GIN,0.726457399103139,0.7443946188340808,1.7937219730941756

@@ -1,0 +1,3 @@
+dataset,gnn_type,best_acc_no_curriculum,best_acc_curriculum,improvement_pct
+IMDB-BINARY,GIN,0.725,0.685,-3.9999999999999925
+MUTAG,GIN,0.8947368421052632,0.868421052631579,-2.631578947368418

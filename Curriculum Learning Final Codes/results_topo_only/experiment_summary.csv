@@ -1,0 +1,3 @@
+dataset,gnn_type,best_acc_no_curriculum,best_acc_curriculum,improvement_pct
+NCI1,GIN,0.6922141119221411,N/A,
+NCI109,GIN,0.6682808716707022,N/A,

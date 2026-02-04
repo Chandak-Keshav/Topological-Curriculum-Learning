@@ -1,0 +1,2 @@
+dataset,gnn_type,best_threshold,best_threshold_acc,best_diffusion_time,best_diffusion_acc
+NCI109,GIN,0.2,0.6573849878934624,1,0.6585956416464891
